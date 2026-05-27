@@ -1,0 +1,6 @@
+student_id,student_name,average_percentage,total_marks,average_attendance,average_study_hours,failed_subjects,performance_level
+102,Ananya,83.0,415,89.6,6.6,0,Excellent
+104,Priya,74.0,370,82.8,5.2,0,Good
+101,Aarav,72.8,364,82.4,5.0,0,Good
+103,Rohan,59.4,297,71.0,3.2,0,Average
+105,Kabir,56.4,282,68.6,2.6,0,Average

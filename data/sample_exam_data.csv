@@ -1,0 +1,26 @@
+student_id,student_name,semester,subject,marks_obtained,max_marks,attendance_percent,study_hours_per_week,assignment_score
+101,Aarav,1,Mathematics,78,100,86,6,8
+101,Aarav,1,Programming in C,84,100,91,7,9
+101,Aarav,1,Computer Fundamentals,72,100,83,5,7
+101,Aarav,1,Communication Skills,69,100,78,3,8
+101,Aarav,1,Digital Logic,61,100,74,4,6
+102,Ananya,1,Mathematics,88,100,92,8,9
+102,Ananya,1,Programming in C,91,100,95,9,10
+102,Ananya,1,Computer Fundamentals,79,100,89,6,8
+102,Ananya,1,Communication Skills,82,100,88,5,9
+102,Ananya,1,Digital Logic,75,100,84,5,7
+103,Rohan,1,Mathematics,56,100,68,3,5
+103,Rohan,1,Programming in C,63,100,72,4,6
+103,Rohan,1,Computer Fundamentals,58,100,70,3,5
+103,Rohan,1,Communication Skills,71,100,80,4,7
+103,Rohan,1,Digital Logic,49,100,65,2,4
+104,Priya,1,Mathematics,74,100,82,5,7
+104,Priya,1,Programming in C,80,100,87,7,8
+104,Priya,1,Computer Fundamentals,77,100,85,6,8
+104,Priya,1,Communication Skills,73,100,81,4,7
+104,Priya,1,Digital Logic,66,100,79,4,6
+105,Kabir,1,Mathematics,45,100,61,2,4
+105,Kabir,1,Programming in C,59,100,69,3,5
+105,Kabir,1,Computer Fundamentals,62,100,72,3,6
+105,Kabir,1,Communication Skills,64,100,75,3,6
+105,Kabir,1,Digital Logic,52,100,66,2,4

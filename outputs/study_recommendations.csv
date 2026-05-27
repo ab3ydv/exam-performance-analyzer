@@ -1,0 +1,7 @@
+student_name,subject,percentage,attendance_percent,study_hours_per_week,suggestion
+Rohan,Mathematics,56.0,68,3,"Improve attendance, increase weekly study hours, practice assignments"
+Rohan,Computer Fundamentals,58.0,70,3,"Improve attendance, increase weekly study hours, practice assignments"
+Rohan,Digital Logic,49.0,65,2,"Improve attendance, increase weekly study hours, practice assignments"
+Kabir,Mathematics,45.0,61,2,"Improve attendance, increase weekly study hours, practice assignments"
+Kabir,Programming in C,59.0,69,3,"Improve attendance, increase weekly study hours, practice assignments"
+Kabir,Digital Logic,52.0,66,2,"Improve attendance, increase weekly study hours, practice assignments"
